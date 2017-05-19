@@ -15,6 +15,7 @@ There is a desire to make these standard, easier to interact with, easier to cre
 Most of these ideas are superseded by a `rasterio` backend for `xarray`
 * https://github.com/pydata/xarray/pull/1070
 * https://github.com/pydata/xarray/pull/1260
+* https://anaconda.org/jhamman/rasterio_to_xarray/notebook
 
 # Proposal
 ## Interface
